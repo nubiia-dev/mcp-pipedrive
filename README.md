@@ -3,13 +3,13 @@
 [![npm version](https://img.shields.io/npm/v/@nubiia/mcp-pipedrive.svg)](https://www.npmjs.com/package/@nubiia/mcp-pipedrive)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node Version](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org)
-[![by Nubiia](https://img.shields.io/badge/by-Nubiia-6C4EE3)](https://nubiia.es)
+[![by Nubiia](https://img.shields.io/badge/by-Nubiia-6C4EE3)](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-pipedrive#pipedrive)
 
 > The most complete and robust Pipedrive MCP implementation for Claude
 
 A production-ready [Model Context Protocol](https://modelcontextprotocol.io) server that provides Claude with comprehensive access to the Pipedrive CRM API. This server enables seamless automation of sales workflows, deal management, contact organization, and activity tracking through natural language conversations.
 
-> Built and maintained by **[Nubiia](https://nubiia.es)** — automatización e integraciones con IA para negocios (MCP, Holded, Pipedrive y más). ¿Quieres algo así para tu empresa? Escríbenos en **[nubiia.es](https://nubiia.es)**.
+> Built and maintained by **[Nubiia](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-pipedrive#pipedrive)** — automatización e integraciones con IA para negocios (MCP, Holded, Pipedrive y más). ¿Quieres algo así para tu empresa? Escríbenos en **[nubiia.es](https://nubiia.es/conectar-pipedrive-con-ia/?utm_source=github&utm_medium=readme&utm_campaign=mcp-pipedrive)**.
 
 ## Features
 
@@ -501,11 +501,11 @@ Please see [SECURITY.md](./SECURITY.md) for our security policy and how to repor
 
 ## About Nubiia
 
-This MCP server is built and maintained by **[Nubiia](https://nubiia.es)**.
+This MCP server is built and maintained by **[Nubiia](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-pipedrive#pipedrive)**.
 
 [Nubiia](https://nubiia.es) ayuda a empresas a **automatizar procesos e integrar sus herramientas con IA**: servidores MCP a medida, integraciones con CRMs y ERPs (Pipedrive, Holded y más), y agentes que conectan tus datos de negocio con asistentes como Claude. Este `@nubiia/mcp-pipedrive` es un ejemplo open source de lo que hacemos.
 
-👉 ¿Quieres una integración o automatización con IA para tu negocio? **[nubiia.es](https://nubiia.es)** · ✉️ [hola@nubiia.es](mailto:hola@nubiia.es)
+👉 ¿Quieres una integración o automatización con IA para tu negocio? **[nubiia.es](https://nubiia.es/conectar-pipedrive-con-ia/?utm_source=github&utm_medium=readme&utm_campaign=mcp-pipedrive)** · ✉️ [hola@nubiia.es](mailto:hola@nubiia.es)
 
 ## License
 
