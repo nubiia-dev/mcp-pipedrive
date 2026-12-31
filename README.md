@@ -11,6 +11,15 @@ A production-ready [Model Context Protocol](https://modelcontextprotocol.io) ser
 
 > Built and maintained by **[Nubiia](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-pipedrive#pipedrive)** — automatización e integraciones con IA para negocios (MCP, Holded, Pipedrive y más). ¿Quieres algo así para tu empresa? Escríbenos en **[nubiia.es](https://nubiia.es/conectar-pipedrive-con-ia/?utm_source=github&utm_medium=readme&utm_campaign=mcp-pipedrive)**.
 
+## Try it on Glama
+
+[![nubiia-dev/mcp-pipedrive MCP server](https://glama.ai/mcp/servers/nubiia-dev/mcp-pipedrive/badges/score.svg)](https://glama.ai/mcp/servers/nubiia-dev/mcp-pipedrive)
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/nubiia-dev/mcp-pipedrive). From the listing you can:
+
+- browse its tools and check its quality score
+- test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing it
+
 ## Features
 
 - **300+ Tools Across 29 Categories** - Complete coverage of the entire Pipedrive REST API (v1 + v2)
